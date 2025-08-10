@@ -1,0 +1,21 @@
+{
+  "name": "vira-orange-clone",
+  "displayName": "vira-orange-clone",
+  "description": "[rsenna] Vira Orange",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "[rsenna] Vira Orange ",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vira-orange-color-theme.json"
+      }
+    ]
+  }
+}
